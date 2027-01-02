@@ -1,0 +1,39 @@
+{
+  "standard": "TIKORA REAL-WORLD FUNCTIONALITY, DEVICE RESOURCE INTEGRATION & ZERO-DEAD-FEATURE STANDARD",
+  "schemaVersion": 1,
+  "policyUrl": "https://github.com/ravaunrichards/Tikora/blob/main/docs/TIKORA_REAL_WORLD_FUNCTIONALITY_STANDARD.md",
+  "adoptionDocument": "docs/TIKORA_REAL_WORLD_FUNCTIONALITY_STANDARD_ADOPTION.md",
+  "evidenceCategories": [
+    "ui-navigation-interaction",
+    "backend-api-database",
+    "authentication-authorization",
+    "real-data-persistence",
+    "device-resource-permissions",
+    "realtime-communication",
+    "android-browser-compatibility",
+    "failure-recovery",
+    "end-to-end-user-acceptance"
+  ],
+  "workspaces": [
+    {
+      "id": "tikora-media-player",
+      "name": "Tikora Media Player",
+      "repositoryScope": "ravaunrichards/Tikora_Media_Player",
+      "acceptanceScope": "Media library discovery, playback, queue controls, supported audio/video codecs, device output and file handling.",
+      "status": "audit-required",
+      "requiredEvidence": [
+        "ui-navigation-interaction",
+        "backend-api-database",
+        "authentication-authorization",
+        "real-data-persistence",
+        "device-resource-permissions",
+        "realtime-communication",
+        "android-browser-compatibility",
+        "failure-recovery",
+        "end-to-end-user-acceptance"
+      ],
+      "evidence": {},
+      "auditNotes": "Not yet audited; no completion claim."
+    }
+  ]
+}
